@@ -20,10 +20,10 @@ function ArrowIcon() {
 export default function Footer() {
   return (
     <footer className="mb-16">
-      <ul className="font-sm mt-8 flex flex-col space-x-0 space-y-2 text-neutral-600 md:flex-row md:space-x-4 md:space-y-0 dark:text-neutral-300">
+      <ul className="font-sm mt-8 flex flex-col space-x-0 space-y-2 text-stone-600 md:flex-row md:space-x-4 md:space-y-0 dark:text-stone-300">
         <li>
           <a
-            className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
+            className="flex items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
             rel="noopener noreferrer"
             target="_blank"
             href="mailto:giabaobui@baobuild.dev"
@@ -34,7 +34,7 @@ export default function Footer() {
         </li>
         <li>
           <a
-            className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
+            className="flex items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
             rel="noopener noreferrer"
             target="_blank"
             href="https://github.com/giabaobui-nedy"
@@ -45,7 +45,7 @@ export default function Footer() {
         </li>
         <li>
           <a
-            className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
+            className="flex items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
             rel="noopener noreferrer"
             target="_blank"
             href="https://linkedin.com/in/gia-bao-bui-227476227/"
@@ -56,7 +56,7 @@ export default function Footer() {
         </li>
         <li>
           <a
-            className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
+            className="flex items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
             rel="noopener noreferrer"
             target="_blank"
             href="/rss"
@@ -66,9 +66,9 @@ export default function Footer() {
           </a>
         </li>
       </ul>
-      <p className="mt-8 text-neutral-600 dark:text-neutral-300 flex items-center gap-1.5">
+      <p className="mt-8 text-stone-600 dark:text-stone-300 flex items-center gap-1.5">
         © {new Date().getFullYear()} Gia Bao Bui
-        <EighthNote className="w-2.5 h-auto text-neutral-400 dark:text-neutral-600" />
+        <EighthNote className="w-2.5 h-auto text-stone-400 dark:text-stone-600" />
       </p>
     </footer>
   )

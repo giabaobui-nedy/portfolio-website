@@ -3,16 +3,24 @@
 
 @theme inline {
   --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --font-sans: var(--font-ubuntu-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ubuntu-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
 ::selection {
-  background-color: #47a3f3;
-  color: #fefefe;
+  background-color: var(--accent);
+  color: var(--paper);
 }
 
 :root {
-  /* Darker than the selection blue so accent text passes WCAG AA on white */
-  --accent: #1f6fb2;
+  /* #BF4417 keeps accent text at 5:1 on the paper background (WCAG AA) */
+  --accent: #bf4417;
+  --accent-soft: #fbe9e1;
+  --paper: #fbfaf7;
+  --ink: #1c1917;
   --sh-class: #2d5e9d;
   --sh-identifier: #354150;
   --sh-sign: #8996a3;
@@ -25,7 +33,10 @@
 }
 
 .dark {
-  --accent: #5cb0f5;
+  --accent: #f0713f;
+  --accent-soft: #3a1d12;
+  --paper: #141211;
+  --ink: #f5f3f0;
   --sh-class: #4c97f8;
   --sh-identifier: white;
   --sh-keyword: #f47067;
@@ -173,11 +184,11 @@ p, li {
 }
 
 .prose a {
-  @apply underline transition-all decoration-neutral-400 dark:decoration-neutral-600 underline-offset-2 decoration-[0.1em] hover:text-accent hover:decoration-accent;
+  @apply underline transition-all decoration-stone-400 dark:decoration-stone-600 underline-offset-2 decoration-[0.1em] hover:text-accent hover:decoration-accent;
 }
 
 .prose .anchor:after {
-  @apply text-neutral-300 dark:text-neutral-700;
+  @apply text-stone-300 dark:text-stone-700;
   content: '#';
 }
 
@@ -186,7 +197,7 @@ p, li {
 }
 
 .prose pre {
-  @apply bg-neutral-50 dark:bg-neutral-900 rounded-lg overflow-x-auto border border-neutral-200 dark:border-neutral-900 py-2 px-3 text-sm;
+  @apply bg-stone-50 dark:bg-stone-900 rounded-lg overflow-x-auto border border-stone-200 dark:border-stone-900 py-2 px-3 text-sm;
 }
 
 .prose code {
@@ -209,7 +220,7 @@ p, li {
 }
 
 .prose p {
-  @apply my-4 text-neutral-800 dark:text-neutral-200;
+  @apply my-4 text-stone-800 dark:text-stone-200;
 }
 
 .prose h1 {

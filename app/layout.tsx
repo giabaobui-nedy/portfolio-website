@@ -1,7 +1,6 @@
 import './global.css'
 import type { Metadata } from 'next'
-import { GeistSans } from 'geist/font/sans'
-import { GeistMono } from 'geist/font/mono'
+import { Ubuntu_Sans, Ubuntu_Sans_Mono } from 'next/font/google'
 import { Navbar } from './components/nav'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
@@ -9,18 +8,30 @@ import Footer from './components/footer'
 import { GlobalFloatingNotes } from './components/music'
 import { baseUrl } from './sitemap'
 
+const sans = Ubuntu_Sans({
+  subsets: ['latin'],
+  variable: '--font-ubuntu-sans',
+  display: 'swap',
+})
+
+const mono = Ubuntu_Sans_Mono({
+  subsets: ['latin'],
+  variable: '--font-ubuntu-mono',
+  display: 'swap',
+})
+
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: 'Gia Bao Bui — Software Engineer',
+    default: 'Gia Bao Bui — Associate Software Engineer at Canonical',
     template: '%s | Gia Bao Bui',
   },
   description:
-    'Software Engineer with experience building production-grade, API-driven systems. Strong foundation in TypeScript, Python, React, and cloud-native AWS environments.',
+    'Associate Software Engineer at Canonical. 2+ years building production-grade, API-driven systems in TypeScript, Python and Go, from event-driven microservices on AWS to live laboratory software.',
   openGraph: {
-    title: 'Gia Bao Bui — Software Engineer',
+    title: 'Gia Bao Bui — Associate Software Engineer at Canonical',
     description:
-      'Software Engineer with experience building production-grade, API-driven systems across frontend and backend services.',
+      'Associate Software Engineer at Canonical, working on the Snap Store. Previously SONIQ Digital and CSIRO.',
     url: baseUrl,
     siteName: 'Gia Bao Bui',
     locale: 'en_US',
@@ -53,9 +64,9 @@ export default function RootLayout({
       lang="en"
       suppressHydrationWarning
       className={cx(
-        'text-black bg-white dark:text-white dark:bg-black',
-        GeistSans.variable,
-        GeistMono.variable
+        'text-ink bg-paper',
+        sans.variable,
+        mono.variable
       )}
     >
       <head>

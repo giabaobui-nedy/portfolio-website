@@ -41,16 +41,16 @@ function FlyingNotes({ trigger }: { trigger: number }) {
   if (trigger === 0) return null
   return (
     <div key={trigger} className="absolute inset-0 pointer-events-none">
-      <span className="absolute left-1/2 top-1/2 text-neutral-400 dark:text-neutral-500 fly-out-1">
+      <span className="absolute left-1/2 top-1/2 text-stone-400 dark:text-stone-500 fly-out-1">
         <QuarterNoteSm />
       </span>
-      <span className="absolute left-1/2 top-1/2 text-neutral-400 dark:text-neutral-500 fly-out-2">
+      <span className="absolute left-1/2 top-1/2 text-stone-400 dark:text-stone-500 fly-out-2">
         <EighthNoteSm />
       </span>
-      <span className="absolute left-1/2 top-1/2 text-neutral-400 dark:text-neutral-500 fly-out-3">
+      <span className="absolute left-1/2 top-1/2 text-stone-400 dark:text-stone-500 fly-out-3">
         <BeamedSm />
       </span>
-      <span className="absolute left-1/2 top-1/2 text-neutral-400 dark:text-neutral-500 fly-out-4">
+      <span className="absolute left-1/2 top-1/2 text-stone-400 dark:text-stone-500 fly-out-4">
         <QuarterNoteSm />
       </span>
     </div>
@@ -85,7 +85,7 @@ function TimelineMarker({ date, seed }: { date?: string; seed: number }) {
   const iconClassName = `h-auto transition-all duration-200 cursor-pointer ${
     show
       ? 'text-accent scale-[1.35]'
-      : 'text-neutral-400 dark:text-neutral-500'
+      : 'text-stone-400 dark:text-stone-500'
   }`
 
   const icon =
@@ -112,7 +112,7 @@ function TimelineMarker({ date, seed }: { date?: string; seed: number }) {
         </span>
         <FlyingNotes trigger={hoverCount} />
         {show && date && (
-          <div className="absolute left-7 top-1/2 -translate-y-1/2 whitespace-nowrap bg-neutral-800 dark:bg-neutral-200 text-white dark:text-black text-xs font-medium px-2 py-1 rounded shadow-lg z-20">
+          <div className="absolute left-7 top-1/2 -translate-y-1/2 whitespace-nowrap bg-stone-800 dark:bg-stone-200 text-white dark:text-black text-xs font-medium px-2 py-1 rounded shadow-lg z-20">
             {date}
           </div>
         )}
@@ -129,7 +129,7 @@ type TimelineItemProps = {
 }
 
 function BulletNote({ seed }: { seed: number }) {
-  const className = 'h-auto text-neutral-400 dark:text-neutral-500'
+  const className = 'h-auto text-stone-400 dark:text-stone-500'
 
   const note =
     seed % 3 === 1 ? (
@@ -159,7 +159,7 @@ export function TimelineList({
       {items.map((item, index) => (
         <li
           key={index}
-          className={`list-none marker:content-none flex items-start gap-2.5 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300 ${itemClassName}`.trim()}
+          className={`list-none marker:content-none flex items-start gap-2.5 text-sm leading-relaxed text-stone-700 dark:text-stone-300 ${itemClassName}`.trim()}
         >
           <span className="mt-0.5 shrink-0" aria-hidden="true">
             <BulletNote seed={hashStr(`${index}-${String(item)}`)} />
@@ -192,7 +192,7 @@ export function Timeline({ children }: { children: ReactNode }) {
     <div className="relative ml-3">
       {/* Curvy vertical music staff lines */}
       <svg
-        className="absolute left-[-10px] top-0 h-full w-[22px] text-neutral-200 dark:text-neutral-800 pointer-events-none"
+        className="absolute left-[-10px] top-0 h-full w-[22px] text-stone-200 dark:text-stone-800 pointer-events-none"
         width="22"
         height="100%"
         viewBox="0 0 22 100"

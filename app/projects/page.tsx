@@ -49,7 +49,7 @@ const projects: Project[] = [
     stack: ['Python', 'LaTeX/Tectonic', 'YAML', 'Bash', 'Claude Agent Skills'],
     bullets: [
       'Designed a spec-driven CV tailoring pipeline where YAML job-ad specs select canonical evidence bullets, decoupling tailoring decisions from LaTeX rendering to make every submitted application reproducible and auditable.',
-      'Built Python renderers and a one-command Bash compile pipeline transforming YAML specs and a reusable bullet bank into submission-ready PDF CVs and cover letters via Tectonic.',
+      'Built Python renderers and a one-command Bash compile pipeline that turns YAML specs and a reusable bullet bank into submission-ready PDF CVs and cover letters via Tectonic.',
       'Implemented four LLM agent skills (research, tailor-cv, cover-letter, add-bullet) that constrain model output to canonical evidence records, preventing overclaim while standardising application artefacts across models.',
     ],
     links: [
@@ -63,7 +63,7 @@ const projects: Project[] = [
     title: 'Logistics Company Platform',
     subtitle: 'Cloud-Native Full Stack',
     year: '2025',
-    stack: ['Next.js', 'GraphQL', 'Terraform', 'GitHub Actions', 'AWS'],
+    stack: ['Next.js', 'GraphQL', 'Terraform', 'Docker', 'GitHub Actions', 'AWS'],
     bullets: [
       'Designed and implemented a containerised full-stack platform with infrastructure provisioned using Terraform (ECR, ECS Fargate, ALB, IAM, CloudWatch).',
       'Built CI/CD pipelines using GitHub Actions to automate linting, type checking, Docker image builds, and conditional production deployments with OIDC-based AWS authentication.',
@@ -81,7 +81,7 @@ const projects: Project[] = [
     year: '2024',
     stack: ['Java', 'JavaFX', 'SQLite', 'ORMLite', 'JUnit'],
     bullets: [
-      'Designed and implemented a layered system using Clean Architecture (Ports & Adapters), separating domain logic from infrastructure to ensure testability, extensibility, and maintainability.',
+      'Designed and implemented a layered system using Clean Architecture (Ports & Adapters), keeping domain logic separate from infrastructure so it can be tested without the database or UI.',
       'Developed a rule-based weekly planning algorithm to schedule tasks based on priority, constraints, and user-defined working hours, supporting deterministic and scalable planning behaviour.',
       'Practised test-driven development by writing JUnit integration and unit tests first, then validating AI-generated repository and DAO implementations (ORMLite) against those tests to enforce correctness.',
     ],
@@ -100,7 +100,7 @@ const projects: Project[] = [
     stack: ['Python', 'FastAPI', 'WebSockets', 'Docker', 'PostgreSQL'],
     bullets: [
       'Designed a modular, multi-threaded, event-driven backend system with clear API boundaries to support extensibility and correctness as system requirements evolved.',
-      'Acted as team lead to manage internal team communication styles and external client relations, delivering a modular backend system.',
+      'Led a six-person capstone team, running weekly client updates and milestone check-ins every three weeks, and delivered a modular backend system.',
       'Collaborated with frontend and data teams to define API contracts and support end-to-end system integration.',
       'Containerised system components using Docker and orchestrated multi-service deployments with Docker Compose to support repeatable development and testing environments.',
     ],
@@ -117,7 +117,7 @@ const projects: Project[] = [
     year: '2024',
     stack: ['Python', 'TensorFlow', 'NetworkX'],
     bullets: [
-      'Integrated TensorFlow DL models with graph search algorithms to deliver intelligent route planning with ETA estimation, connecting pre-trained model outputs end-to-end through to a live GUI.',
+      'Integrated TensorFlow DL models with graph search algorithms to deliver route planning with ETA estimates, connecting pre-trained model outputs end-to-end through to a live GUI.',
       'Visualised map routing data and coordinate traversal algorithms using NetworkX, simulating real-world network topographies akin to lat/long mapping systems.',
       'Enforced effective OOP to abstract different stages of developing a DL model, creating a reusable BaseModel interface and delegating each model\u2019s specific implementation in its subclass.',
     ],
@@ -139,7 +139,7 @@ const projects: Project[] = [
     stack: ['Kotlin', 'Android Jetpack', 'Room', 'LiveData'],
     bullets: [
       'Built an Android planner with auto-generated diary logs, enabling full CRUD operations on tasks and a clear separation of concerns by applying the Repository pattern with Android Room, ViewModel, and LiveData.',
-      'Achieved faster app startup and responsiveness — reduced startup timing and frame timing by 7.1% on startup, 4.56% on scrolling, and 3.52% on navigating by adding Baseline Profiles, verified using Macrobenchmark tests.',
+      'Achieved faster app startup and responsiveness, reducing startup timing and frame timing by 7.1% on startup, 4.56% on scrolling, and 3.52% on navigating by adding Baseline Profiles, verified using Macrobenchmark tests.',
     ],
     links: [
       {
@@ -159,7 +159,7 @@ const projects: Project[] = [
     stack: ['Python', 'React', 'Ganache', 'MySQL', 'FastAPI'],
     bullets: [
       'Designed a system with two databases to improve data security and integrity by classifying which data to store on-chain (Ganache) or off-chain (MySQL), and how to link related records across databases.',
-      'Integrated both databases behind a FastAPI service layer, enabling core bidding UI flows — list, bid, and settle assets — by exposing validated REST endpoints that coordinate business logic on on- or off-chain data.',
+      'Integrated both databases behind a FastAPI service layer, enabling the core bidding flows (list, bid, settle assets) through validated REST endpoints that coordinate business logic across on-chain and off-chain data.',
     ],
     links: [
       {
@@ -201,7 +201,7 @@ function DemoThumbnail({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Watch the ${project.title} demo`}
-      className={`group/thumb relative block overflow-hidden rounded-md border border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-900 ${className}`}
+      className={`group/thumb relative block overflow-hidden rounded-md border border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900 ${className}`}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
@@ -226,9 +226,9 @@ export default function ProjectsPage() {
     <section>
       <h1 className="mb-2 text-3xl font-semibold tracking-tight flex items-center gap-3">
         Projects
-        <BeamedNotes className="w-6 h-auto text-neutral-300 dark:text-neutral-700 sway" />
+        <BeamedNotes className="w-6 h-auto text-stone-300 dark:text-stone-700 sway" />
       </h1>
-      <p className="mb-10 text-neutral-600 dark:text-neutral-400">
+      <p className="mb-10 text-stone-600 dark:text-stone-400">
         A collection of personal and academic projects spanning cloud-native
         platforms, AI systems, mobile apps, and more.
       </p>
@@ -237,10 +237,10 @@ export default function ProjectsPage() {
         {sortedProjects.map((project) => (
           <TimelineItem key={project.title} date={project.year}>
             <article
-              className={`piano-card rounded-lg border transition-colors hover:border-accent ${
+              className={`piano-card rounded-xl border transition-colors hover:border-accent ${
                 project.featured
-                  ? 'p-6 border-neutral-300 dark:border-neutral-700 bg-neutral-50/60 dark:bg-neutral-900/40'
-                  : 'p-5 border-neutral-200 dark:border-neutral-800'
+                  ? 'p-6 border-stone-300 dark:border-stone-700 bg-stone-50/60 dark:bg-stone-900/40'
+                  : 'p-5 border-stone-200 dark:border-stone-800'
               }`}
             >
               {project.featured && (
@@ -256,13 +256,13 @@ export default function ProjectsPage() {
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1 gap-x-3">
                     <h2
-                      className={`font-medium text-neutral-900 dark:text-neutral-100 ${
+                      className={`font-medium text-stone-900 dark:text-stone-100 ${
                         project.featured ? 'text-xl' : 'text-lg'
                       }`}
                     >
                       {project.title}
                     </h2>
-                    <span className="text-sm text-neutral-500 dark:text-neutral-400 shrink-0">
+                    <span className="font-mono text-xs text-stone-500 dark:text-stone-400 shrink-0">
                       {project.subtitle} · {project.year}
                     </span>
                   </div>
@@ -271,7 +271,7 @@ export default function ProjectsPage() {
                     {project.bullets.map((bullet) => (
                       <li
                         key={bullet}
-                        className="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed pl-4 relative before:content-['•'] before:absolute before:left-0 before:text-neutral-400"
+                        className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed pl-4 relative before:content-['•'] before:absolute before:left-0 before:text-stone-400"
                       >
                         {bullet}
                       </li>
@@ -300,7 +300,7 @@ export default function ProjectsPage() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm text-neutral-600 dark:text-neutral-400 hover:text-accent transition-colors"
+                    className="text-sm text-stone-600 dark:text-stone-400 hover:text-accent transition-colors"
                   >
                     {link.label}
                     <ExternalLinkIcon />
