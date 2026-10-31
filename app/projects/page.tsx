@@ -226,7 +226,7 @@ export default function ProjectsPage() {
     <section>
       <h1 className="mb-2 text-3xl font-semibold tracking-tight flex items-center gap-3">
         Projects
-        <BeamedNotes className="w-6 h-auto text-stone-300 dark:text-stone-700 sway" />
+        <BeamedNotes className="w-6 h-auto text-accent/40 sway" />
       </h1>
       <p className="mb-10 text-stone-600 dark:text-stone-400">
         A collection of personal and academic projects spanning cloud-native
@@ -237,7 +237,7 @@ export default function ProjectsPage() {
         {sortedProjects.map((project) => (
           <TimelineItem key={project.title} date={project.year}>
             <article
-              className={`piano-card rounded-xl border transition-colors hover:border-accent ${
+              className={`rounded-xl border transition-colors hover:border-accent ${
                 project.featured
                   ? 'p-6 border-stone-300 dark:border-stone-700 bg-stone-50/60 dark:bg-stone-900/40'
                   : 'p-5 border-stone-200 dark:border-stone-800'

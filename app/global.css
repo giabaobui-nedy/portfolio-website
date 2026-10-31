@@ -118,42 +118,6 @@ html {
   animation: fly-out-tl 0.5s ease-out 0.12s forwards;
 }
 
-/* Piano key accent on project cards */
-.piano-card {
-  position: relative;
-  overflow: hidden;
-}
-
-.piano-card::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: repeating-linear-gradient(
-    to right,
-    currentColor 0px,
-    currentColor 20px,
-    transparent 20px,
-    transparent 22px,
-    currentColor 22px,
-    currentColor 36px,
-    transparent 36px,
-    transparent 38px,
-    currentColor 38px,
-    currentColor 52px,
-    transparent 52px,
-    transparent 54px
-  );
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.piano-card:hover::after {
-  opacity: 0.15;
-}
-
 p, li {
   text-wrap: pretty;
 }

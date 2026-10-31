@@ -41,16 +41,16 @@ function FlyingNotes({ trigger }: { trigger: number }) {
   if (trigger === 0) return null
   return (
     <div key={trigger} className="absolute inset-0 pointer-events-none">
-      <span className="absolute left-1/2 top-1/2 text-stone-400 dark:text-stone-500 fly-out-1">
+      <span className="absolute left-1/2 top-1/2 text-accent/60 fly-out-1">
         <QuarterNoteSm />
       </span>
-      <span className="absolute left-1/2 top-1/2 text-stone-400 dark:text-stone-500 fly-out-2">
+      <span className="absolute left-1/2 top-1/2 text-accent/60 fly-out-2">
         <EighthNoteSm />
       </span>
-      <span className="absolute left-1/2 top-1/2 text-stone-400 dark:text-stone-500 fly-out-3">
+      <span className="absolute left-1/2 top-1/2 text-accent/60 fly-out-3">
         <BeamedSm />
       </span>
-      <span className="absolute left-1/2 top-1/2 text-stone-400 dark:text-stone-500 fly-out-4">
+      <span className="absolute left-1/2 top-1/2 text-accent/60 fly-out-4">
         <QuarterNoteSm />
       </span>
     </div>
@@ -85,7 +85,7 @@ function TimelineMarker({ date, seed }: { date?: string; seed: number }) {
   const iconClassName = `h-auto transition-all duration-200 cursor-pointer ${
     show
       ? 'text-accent scale-[1.35]'
-      : 'text-stone-400 dark:text-stone-500'
+      : 'text-accent/45'
   }`
 
   const icon =
@@ -129,7 +129,7 @@ type TimelineItemProps = {
 }
 
 function BulletNote({ seed }: { seed: number }) {
-  const className = 'h-auto text-stone-400 dark:text-stone-500'
+  const className = 'h-auto text-accent/45'
 
   const note =
     seed % 3 === 1 ? (

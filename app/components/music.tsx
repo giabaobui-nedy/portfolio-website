@@ -143,9 +143,9 @@ export function SectionBreak1() {
         <path d="M0 32 C60 24, 140 42, 200 32 S320 24, 400 34" stroke="currentColor" strokeWidth="0.9" />
         <path d="M0 42 C60 34, 140 52, 200 42 S320 34, 400 44" stroke="currentColor" strokeWidth="0.9" />
       </svg>
-      <QuarterNote className="absolute left-[15%] top-[10%] w-3.5 h-auto text-stone-300 dark:text-stone-700 float-note [animation-delay:1s]" />
-      <EighthNote className="absolute right-[30%] top-[20%] w-3 h-auto text-stone-300 dark:text-stone-700 drift-note [animation-delay:0.3s]" />
-      <BeamedNotes className="absolute right-[10%] top-[5%] w-6 h-auto text-stone-200 dark:text-stone-800 wander [animation-delay:2s]" />
+      <QuarterNote className="absolute left-[15%] top-[10%] w-3.5 h-auto text-accent/35 float-note [animation-delay:1s]" />
+      <EighthNote className="absolute right-[30%] top-[20%] w-3 h-auto text-accent/35 drift-note [animation-delay:0.3s]" />
+      <BeamedNotes className="absolute right-[10%] top-[5%] w-6 h-auto text-accent/35 wander [animation-delay:2s]" />
     </div>
   )
 }
@@ -159,9 +159,9 @@ export function SectionBreak2() {
         <path d="M0 28 C70 38, 150 20, 220 30 S300 38, 350 28" stroke="currentColor" strokeWidth="0.9" />
         <path d="M0 38 C70 48, 150 30, 220 40 S300 48, 350 38" stroke="currentColor" strokeWidth="0.9" />
       </svg>
-      <TrebleClef className="absolute left-[8%] top-[-5%] w-5 h-auto text-stone-300 dark:text-stone-700 sway [animation-delay:2.5s] opacity-70" />
-      <EighthNote className="absolute left-[40%] top-[25%] w-3 h-auto text-stone-300 dark:text-stone-700 wander [animation-delay:0.8s]" />
-      <QuarterNote className="absolute right-[15%] top-[15%] w-3 h-auto text-stone-300 dark:text-stone-700 float-note [animation-delay:1.5s]" />
+      <TrebleClef className="absolute left-[8%] top-[-5%] w-5 h-auto text-accent/35 sway [animation-delay:2.5s] opacity-70" />
+      <EighthNote className="absolute left-[40%] top-[25%] w-3 h-auto text-accent/35 wander [animation-delay:0.8s]" />
+      <QuarterNote className="absolute right-[15%] top-[15%] w-3 h-auto text-accent/35 float-note [animation-delay:1.5s]" />
     </div>
   )
 }
@@ -176,10 +176,10 @@ export function SectionBreak3() {
         <path d="M0 40 C50 50, 120 32, 180 42 S260 52, 300 40" stroke="currentColor" strokeWidth="0.8" />
         <path d="M0 50 C50 60, 120 42, 180 52 S260 62, 300 50" stroke="currentColor" strokeWidth="0.8" />
       </svg>
-      <BeamedNotes className="absolute left-[5%] top-[10%] w-5 h-auto text-stone-300 dark:text-stone-700 drift-note [animation-delay:0.5s]" />
-      <QuarterNote className="absolute right-[25%] top-[0%] w-3 h-auto text-stone-300 dark:text-stone-700 sway [animation-delay:3s]" />
-      <EighthNote className="absolute right-[5%] top-[30%] w-4 h-auto text-stone-200 dark:text-stone-800 float-note [animation-delay:1.8s]" />
-      <TrebleClef className="absolute left-[55%] top-[-10%] w-4 h-auto text-stone-200 dark:text-stone-800 wander [animation-delay:4s] opacity-50" />
+      <BeamedNotes className="absolute left-[5%] top-[10%] w-5 h-auto text-accent/35 drift-note [animation-delay:0.5s]" />
+      <QuarterNote className="absolute right-[25%] top-[0%] w-3 h-auto text-accent/35 sway [animation-delay:3s]" />
+      <EighthNote className="absolute right-[5%] top-[30%] w-4 h-auto text-accent/35 float-note [animation-delay:1.8s]" />
+      <TrebleClef className="absolute left-[55%] top-[-10%] w-4 h-auto text-accent/35 wander [animation-delay:4s] opacity-50" />
     </div>
   )
 }
@@ -198,18 +198,16 @@ export function SectionBreak4() {
         <path d="M0 16 C30 10, 80 22, 120 16 S170 10, 200 16" stroke="currentColor" strokeWidth="0.7" />
         <path d="M0 24 C30 18, 80 30, 120 24 S170 18, 200 24" stroke="currentColor" strokeWidth="0.7" />
       </svg>
-      <EighthNote className="absolute left-[20%] top-[5%] w-3 h-auto text-stone-300 dark:text-stone-700 wander [animation-delay:1s]" />
-      <QuarterNote className="absolute left-[50%] top-[20%] w-3 h-auto text-stone-300 dark:text-stone-700 drift-note [animation-delay:2.5s]" />
-      <BeamedNotes className="absolute right-[8%] top-[5%] w-5 h-auto text-stone-300 dark:text-stone-700 float-note [animation-delay:0.5s]" />
+      <EighthNote className="absolute left-[20%] top-[5%] w-3 h-auto text-accent/35 wander [animation-delay:1s]" />
+      <QuarterNote className="absolute left-[50%] top-[20%] w-3 h-auto text-accent/35 drift-note [animation-delay:2.5s]" />
+      <BeamedNotes className="absolute right-[8%] top-[5%] w-5 h-auto text-accent/35 float-note [animation-delay:0.5s]" />
     </div>
   )
 }
 
 /* ── Global floating notes (edges of viewport) ── */
 
-const NOTE_LIGHT = 'text-stone-300'
-const NOTE_DARK = 'dark:text-stone-600'
-const NOTE_CLS = `${NOTE_LIGHT} ${NOTE_DARK}`
+const NOTE_CLS = 'text-accent/25'
 
 export function GlobalFloatingNotes() {
   return (

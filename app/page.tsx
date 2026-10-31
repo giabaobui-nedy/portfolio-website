@@ -117,7 +117,7 @@ export default function Page() {
             </h1>
             <p className="text-stone-600 dark:text-stone-400 flex items-center gap-2">
               Associate Software Engineer at Canonical
-              <EighthNote className="w-2.5 h-auto text-stone-400 dark:text-stone-600 sway" />
+              <EighthNote className="w-2.5 h-auto text-accent/50 sway" />
             </p>
           </div>
         </div>
@@ -242,7 +242,7 @@ export default function Page() {
         <div className="grid gap-4 mb-6">
           <Link
             href="/projects"
-            className="piano-card group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
+            className="group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
           >
             <h3 className="font-medium text-stone-900 dark:text-stone-100 mb-1">
               Logistics Company Platform
@@ -260,7 +260,7 @@ export default function Page() {
           </Link>
           <Link
             href="/projects"
-            className="piano-card group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
+            className="group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
           >
             <h3 className="font-medium text-stone-900 dark:text-stone-100 mb-1">
               Battery Manufacturing Digital Twin
@@ -278,7 +278,7 @@ export default function Page() {
           </Link>
           <Link
             href="/projects"
-            className="piano-card group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
+            className="group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
           >
             <h3 className="font-medium text-stone-900 dark:text-stone-100 mb-1">
               Automated CV Tailoring Pipeline

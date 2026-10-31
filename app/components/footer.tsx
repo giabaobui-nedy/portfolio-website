@@ -68,7 +68,7 @@ export default function Footer() {
       </ul>
       <p className="mt-8 text-stone-600 dark:text-stone-300 flex items-center gap-1.5">
         © {new Date().getFullYear()} Gia Bao Bui
-        <EighthNote className="w-2.5 h-auto text-stone-400 dark:text-stone-600" />
+        <EighthNote className="w-2.5 h-auto text-accent/50" />
       </p>
     </footer>
   )

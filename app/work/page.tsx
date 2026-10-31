@@ -232,7 +232,7 @@ export default function WorkPage() {
     <section>
       <h1 className="mb-2 text-3xl font-semibold tracking-tight flex items-center gap-3">
         Work Experience
-        <QuarterNote className="w-4 h-auto text-stone-300 dark:text-stone-700 sway" />
+        <QuarterNote className="w-4 h-auto text-accent/40 sway" />
       </h1>
       <p className="mb-10 text-stone-600 dark:text-stone-400">
         Associate Software Engineer at Canonical. Before that, production
