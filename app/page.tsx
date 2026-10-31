@@ -68,13 +68,6 @@ const experience = [
   },
 ]
 
-const soniqHighlights = [
-  'Re-architected the transactional-outbox pipeline off a managed DMS → Kinesis → Lambda fan-out onto a poller on existing Fargate tasks, cutting production cost by 26% in the first full month',
-  'Built a TypeScript + Playwright CLI that migrates customers off a legacy CMS with dry runs, verification and rollback, moving 8 to 10 GB enterprise accounts in about an hour each on staging',
-  'Migrated backend microservices to Go against a shared OpenAPI contract with the engineer who initiated the project, completing the device service (28 operations) as the template for the other three',
-  'Found the cause of a six-week RDS cost regression that doubled dev Aurora spend, an unindexed query scanning a bloated 1.7 GB outbox table, and implemented a composite index to solve it',
-]
-
 const hasCv = fs.existsSync(path.join(process.cwd(), 'public', 'cv.pdf'))
 
 function CtaLink({
@@ -151,43 +144,13 @@ export default function Page() {
           from event-driven microservices on AWS to software running in live
           laboratory environments.
         </p>
-        <p className="mb-6 text-stone-800 dark:text-stone-200 leading-relaxed">
+        <p className="mb-4 text-stone-800 dark:text-stone-200 leading-relaxed">
           Hands-on across frontend and backend services in TypeScript, Python
           and Go, with a focus on resilient, observable systems and strong
           engineering practices in cloud-native environments.
         </p>
 
-        <div className="flex flex-wrap gap-2 mb-8">
-          <CtaLink href="mailto:giabaobui@baobuild.dev" primary>
-            Get in touch
-          </CtaLink>
-          {hasCv && <CtaLink href="/cv.pdf">Download CV</CtaLink>}
-          <CtaLink href="https://github.com/giabaobui-nedy">GitHub</CtaLink>
-          <CtaLink href="https://linkedin.com/in/gia-bao-bui-227476227/">
-            LinkedIn
-          </CtaLink>
-        </div>
-
-        <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
-          {metrics.map((metric) => (
-            <div
-              key={metric.value}
-              className="rounded-lg border border-stone-200 dark:border-stone-800 bg-paper/70 p-3"
-            >
-              <dt className="sr-only">{metric.label}</dt>
-              <dd>
-                <span className="block font-mono text-xl font-semibold tracking-tight text-accent tabular-nums">
-                  {metric.value}
-                </span>
-                <span className="mt-1 block text-xs leading-snug text-stone-600 dark:text-stone-400 text-left">
-                  {metric.label}
-                </span>
-              </dd>
-            </div>
-          ))}
-        </dl>
-
-        <div className="flex flex-wrap gap-1.5 mb-6">
+        <div className="flex flex-wrap gap-1.5 mb-8">
           {[
             'TypeScript',
             'Python',
@@ -206,16 +169,35 @@ export default function Page() {
           ))}
         </div>
 
-        <div className="mb-8 rounded-xl border border-stone-200 dark:border-stone-800 p-4">
-          <h2 className="mb-3 font-mono text-xs uppercase tracking-wider text-stone-500 dark:text-stone-400">
-            Highlights from SONIQ Digital
-          </h2>
-          <ul className="list-disc pl-5 space-y-2 text-sm text-stone-700 dark:text-stone-300 marker:text-accent">
-            {soniqHighlights.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
+        <div className="flex flex-wrap gap-2 mb-10">
+          <CtaLink href="mailto:giabaobui@baobuild.dev" primary>
+            Get in touch
+          </CtaLink>
+          {hasCv && <CtaLink href="/cv.pdf">Download CV</CtaLink>}
+          <CtaLink href="https://github.com/giabaobui-nedy">GitHub</CtaLink>
+          <CtaLink href="https://linkedin.com/in/gia-bao-bui-227476227/">
+            LinkedIn
+          </CtaLink>
         </div>
+
+        <h2 className="mb-3 font-mono text-xs uppercase tracking-wider text-stone-500 dark:text-stone-400">
+          Selected impact
+        </h2>
+        <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+          {metrics.map((metric) => (
+            <div
+              key={metric.value}
+              className="flex flex-col-reverse justify-end rounded-lg border border-stone-200 dark:border-stone-800 bg-paper/70 p-3"
+            >
+              <dt className="mt-1 text-xs leading-snug text-stone-600 dark:text-stone-400">
+                {metric.label}
+              </dt>
+              <dd className="font-mono text-xl font-semibold tracking-tight text-accent tabular-nums">
+                {metric.value}
+              </dd>
+            </div>
+          ))}
+        </dl>
 
         <SectionBreak1 />
 
