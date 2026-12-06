@@ -207,7 +207,7 @@ export function SectionBreak4() {
 
 /* ── Global floating notes (edges of viewport) ── */
 
-const NOTE_CLS = 'text-accent/25'
+const NOTE_CLS = 'text-accent/10 sm:text-accent/25'
 
 export function GlobalFloatingNotes() {
   return (

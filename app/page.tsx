@@ -3,6 +3,7 @@ import Image from 'next/image'
 import fs from 'node:fs'
 import path from 'node:path'
 import { Badge } from 'app/components/badge'
+import { slugify } from 'app/components/slugify'
 import { BlogPostsTimeline } from 'app/components/posts'
 import { Timeline, TimelineItem } from 'app/components/timeline'
 import {
@@ -86,8 +87,8 @@ function CtaLink({
       {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
       className={
         primary
-          ? 'inline-flex items-center rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-white dark:text-black transition-opacity hover:opacity-85'
-          : 'inline-flex items-center rounded-full border border-stone-300 dark:border-stone-700 px-4 py-1.5 text-sm font-medium text-stone-700 dark:text-stone-300 transition-colors hover:border-accent hover:text-accent'
+          ? 'inline-flex items-center min-h-11 sm:min-h-0 rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-white dark:text-black transition-opacity hover:opacity-85'
+          : 'inline-flex items-center min-h-11 sm:min-h-0 rounded-full border border-stone-300 dark:border-stone-700 px-4 py-1.5 text-sm font-medium text-stone-700 dark:text-stone-300 transition-colors hover:border-accent hover:text-accent'
       }
     >
       {children}
@@ -189,7 +190,7 @@ export default function Page() {
               key={metric.value}
               className="flex flex-col-reverse justify-end rounded-lg border border-stone-200 dark:border-stone-800 bg-paper/70 p-3"
             >
-              <dt className="mt-1 text-xs leading-snug text-stone-600 dark:text-stone-400">
+              <dt className="mt-1 text-sm sm:text-xs leading-snug text-stone-600 dark:text-stone-400">
                 {metric.label}
               </dt>
               <dd className="font-mono text-xl font-semibold tracking-tight text-accent tabular-nums">
@@ -218,7 +219,7 @@ export default function Page() {
                 <p className="text-sm text-stone-600 dark:text-stone-400 mb-2">
                   {role.company} · {role.location}
                 </p>
-                <p className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
+                <p className="text-base sm:text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
                   {role.summary}
                 </p>
               </div>
@@ -227,7 +228,7 @@ export default function Page() {
         </Timeline>
         <Link
           href="/work"
-          className="inline-flex items-center text-sm text-stone-600 dark:text-stone-400 hover:text-accent transition-colors mt-4 mb-4"
+          className="inline-flex min-h-11 sm:min-h-0 items-center text-sm text-stone-600 dark:text-stone-400 hover:text-accent transition-colors mt-4 mb-4"
         >
           View full experience
           <ArrowRightIcon />
@@ -241,13 +242,13 @@ export default function Page() {
         </h2>
         <div className="grid gap-4 mb-6">
           <Link
-            href="/projects"
+            href={`/projects#${slugify('Logistics Company Platform')}`}
             className="group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
           >
             <h3 className="font-medium text-stone-900 dark:text-stone-100 mb-1">
               Logistics Company Platform
             </h3>
-            <p className="text-sm text-stone-600 dark:text-stone-400 mb-2">
+            <p className="text-base sm:text-sm text-stone-600 dark:text-stone-400 mb-2">
               Cloud-native full-stack platform with Terraform-provisioned
               infrastructure (ECR, ECS Fargate, ALB) and CI/CD via GitHub Actions.
             </p>
@@ -259,13 +260,13 @@ export default function Page() {
             </div>
           </Link>
           <Link
-            href="/projects"
+            href={`/projects#${slugify('Battery Manufacturing Digital Twin')}`}
             className="group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
           >
             <h3 className="font-medium text-stone-900 dark:text-stone-100 mb-1">
               Battery Manufacturing Digital Twin
             </h3>
-            <p className="text-sm text-stone-600 dark:text-stone-400 mb-2">
+            <p className="text-base sm:text-sm text-stone-600 dark:text-stone-400 mb-2">
               Modular, event-driven backend system with clear API boundaries,
               containerised with Docker and orchestrated with Docker Compose.
             </p>
@@ -277,13 +278,13 @@ export default function Page() {
             </div>
           </Link>
           <Link
-            href="/projects"
+            href={`/projects#${slugify('Automated CV Tailoring Pipeline')}`}
             className="group block p-4 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-accent transition-colors"
           >
             <h3 className="font-medium text-stone-900 dark:text-stone-100 mb-1">
               Automated CV Tailoring Pipeline
             </h3>
-            <p className="text-sm text-stone-600 dark:text-stone-400 mb-2">
+            <p className="text-base sm:text-sm text-stone-600 dark:text-stone-400 mb-2">
               Spec-driven pipeline that turns YAML job-ad specs and a bullet
               bank into tailored PDF CVs, with LLM agent skills that cannot
               overclaim.
@@ -298,7 +299,7 @@ export default function Page() {
         </div>
         <Link
           href="/projects"
-          className="inline-flex items-center text-sm text-stone-600 dark:text-stone-400 hover:text-accent transition-colors mb-4"
+          className="inline-flex min-h-11 sm:min-h-0 items-center text-sm text-stone-600 dark:text-stone-400 hover:text-accent transition-colors mb-4"
         >
           View all projects
           <ArrowRightIcon />
@@ -320,7 +321,7 @@ export default function Page() {
           <p className="text-sm text-stone-600 dark:text-stone-400 mb-2">
             Swinburne University of Technology · GPA: 3.88 / 4.0
           </p>
-          <ul className="text-sm text-stone-700 dark:text-stone-300 space-y-1 list-disc pl-5">
+          <ul className="text-base sm:text-sm text-stone-700 dark:text-stone-300 space-y-1 list-disc pl-5">
             <li>
               Recognised as Highest Achieving Graduate in the Bachelor of Computer
               Science (Professional) cohort

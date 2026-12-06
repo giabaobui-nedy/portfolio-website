@@ -20,49 +20,49 @@ function ArrowIcon() {
 export default function Footer() {
   return (
     <footer className="mb-16">
-      <ul className="font-sm mt-8 flex flex-col space-x-0 space-y-2 text-stone-600 md:flex-row md:space-x-4 md:space-y-0 dark:text-stone-300">
+      <ul className="font-sm mt-8 flex flex-row flex-wrap gap-x-5 text-stone-600 md:gap-x-4 dark:text-stone-300">
         <li>
           <a
-            className="flex items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
+            className="flex min-h-11 sm:min-h-0 items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
             rel="noopener noreferrer"
             target="_blank"
             href="mailto:giabaobui@baobuild.dev"
           >
             <ArrowIcon />
-            <p className="ml-2 h-7">email</p>
+            <p className="ml-2 sm:h-7">email</p>
           </a>
         </li>
         <li>
           <a
-            className="flex items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
+            className="flex min-h-11 sm:min-h-0 items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
             rel="noopener noreferrer"
             target="_blank"
             href="https://github.com/giabaobui-nedy"
           >
             <ArrowIcon />
-            <p className="ml-2 h-7">github</p>
+            <p className="ml-2 sm:h-7">github</p>
           </a>
         </li>
         <li>
           <a
-            className="flex items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
+            className="flex min-h-11 sm:min-h-0 items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
             rel="noopener noreferrer"
             target="_blank"
             href="https://linkedin.com/in/gia-bao-bui-227476227/"
           >
             <ArrowIcon />
-            <p className="ml-2 h-7">linkedin</p>
+            <p className="ml-2 sm:h-7">linkedin</p>
           </a>
         </li>
         <li>
           <a
-            className="flex items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
+            className="flex min-h-11 sm:min-h-0 items-center transition-all hover:text-stone-800 dark:hover:text-stone-100"
             rel="noopener noreferrer"
             target="_blank"
             href="/rss"
           >
             <ArrowIcon />
-            <p className="ml-2 h-7">rss</p>
+            <p className="ml-2 sm:h-7">rss</p>
           </a>
         </li>
       </ul>

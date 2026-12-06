@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { BeamedNotes } from 'app/components/music'
 import { Timeline, TimelineItem } from 'app/components/timeline'
 import { Badge } from 'app/components/badge'
+import { slugify } from 'app/components/slugify'
 
 export const metadata: Metadata = {
   title: 'Projects',
@@ -237,10 +238,11 @@ export default function ProjectsPage() {
         {sortedProjects.map((project) => (
           <TimelineItem key={project.title} date={project.year}>
             <article
-              className={`rounded-xl border transition-colors hover:border-accent ${
+              id={slugify(project.title)}
+              className={`scroll-mt-6 rounded-xl border transition-colors hover:border-accent ${
                 project.featured
-                  ? 'p-6 border-stone-300 dark:border-stone-700 bg-stone-50/60 dark:bg-stone-900/40'
-                  : 'p-5 border-stone-200 dark:border-stone-800'
+                  ? 'p-4 sm:p-6 border-stone-300 dark:border-stone-700 bg-stone-50/60 dark:bg-stone-900/40'
+                  : 'p-4 sm:p-5 border-stone-200 dark:border-stone-800'
               }`}
             >
               {project.featured && (
@@ -267,11 +269,11 @@ export default function ProjectsPage() {
                     </span>
                   </div>
 
-                  <ul className="space-y-1.5 my-3">
+                  <ul className="space-y-3 sm:space-y-1.5 my-3">
                     {project.bullets.map((bullet) => (
                       <li
                         key={bullet}
-                        className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed pl-4 relative before:content-['•'] before:absolute before:left-0 before:text-stone-400"
+                        className="text-base sm:text-sm text-stone-700 dark:text-stone-300 leading-relaxed pl-4 relative before:content-['•'] before:absolute before:left-0 before:text-stone-400"
                       >
                         {bullet}
                       </li>
@@ -293,14 +295,14 @@ export default function ProjectsPage() {
                 ))}
               </div>
 
-              <div className="flex gap-3">
+              <div className="flex gap-5 sm:gap-3">
                 {project.links.map((link) => (
                   <a
                     key={link.label}
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm text-stone-600 dark:text-stone-400 hover:text-accent transition-colors"
+                    className="inline-flex min-h-11 sm:min-h-0 items-center text-sm text-stone-600 dark:text-stone-400 hover:text-accent transition-colors"
                   >
                     {link.label}
                     <ExternalLinkIcon />

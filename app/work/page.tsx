@@ -200,7 +200,7 @@ const roles: Role[] = [
 
 function BulletList({ bullets }: { bullets: string[] }) {
   return (
-    <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-stone-700 dark:text-stone-300 marker:text-accent/60">
+    <ul className="list-disc space-y-3 sm:space-y-2 pl-4 sm:pl-5 text-base sm:text-sm leading-relaxed text-stone-700 dark:text-stone-300 marker:text-accent/60">
       {bullets.map((bullet) => (
         <li key={bullet}>{bullet}</li>
       ))}
@@ -245,7 +245,7 @@ export default function WorkPage() {
           <TimelineItem key={role.company} date={role.period}>
             <article>
               <div className="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
-                <h2 className="flex items-center gap-2 text-lg font-medium text-stone-900 dark:text-stone-100">
+                <h2 className="flex flex-wrap items-center gap-2 text-lg font-medium text-stone-900 dark:text-stone-100">
                   {role.title}
                   {role.current && (
                     <span className="rounded-full bg-accent-soft px-2 py-0.5 font-mono text-[11px] font-normal uppercase tracking-wider text-accent">
@@ -260,7 +260,7 @@ export default function WorkPage() {
               <p className="text-sm text-stone-600 dark:text-stone-400 mb-3">
                 {role.company} · {role.location}
               </p>
-              <p className="text-sm leading-relaxed text-stone-800 dark:text-stone-200 mb-4">
+              <p className="text-base sm:text-sm leading-relaxed text-stone-800 dark:text-stone-200 mb-4">
                 {role.intro}
               </p>
 
@@ -279,14 +279,14 @@ export default function WorkPage() {
                 <div className="mb-4 divide-y divide-stone-200 dark:divide-stone-800 border-y border-stone-200 dark:border-stone-800">
                   {role.groups.map((group) => (
                     <details key={group.title} className="group">
-                      <summary className="flex cursor-pointer list-none items-center gap-2 py-2.5 text-sm font-medium text-stone-800 dark:text-stone-200 hover:text-accent transition-colors [&::-webkit-details-marker]:hidden">
+                      <summary className="flex cursor-pointer list-none items-center gap-2 py-3 sm:py-2.5 text-sm font-medium text-stone-800 dark:text-stone-200 hover:text-accent transition-colors [&::-webkit-details-marker]:hidden">
                         <ChevronIcon />
                         {group.title}
                         <span className="ml-auto text-xs font-normal text-stone-500 dark:text-stone-400">
                           {group.bullets.length}
                         </span>
                       </summary>
-                      <div className="pb-3 pl-5">
+                      <div className="pb-3 sm:pl-5">
                         <BulletList bullets={group.bullets} />
                       </div>
                     </details>
@@ -295,7 +295,7 @@ export default function WorkPage() {
               )}
 
               {role.quote && (
-                <blockquote className="mb-4 border-l-2 border-accent pl-4 text-sm italic leading-relaxed text-stone-700 dark:text-stone-300">
+                <blockquote className="mb-4 border-l-2 border-accent pl-4 text-base sm:text-sm italic leading-relaxed text-stone-700 dark:text-stone-300">
                   “{role.quote.text}”
                   <footer className="mt-1 not-italic text-xs text-stone-500 dark:text-stone-400">
                     {role.quote.source}

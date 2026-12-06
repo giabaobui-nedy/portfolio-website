@@ -88,7 +88,7 @@ export function ThemeToggle() {
   }
 
   if (!mounted) {
-    return <div className="w-8 h-8" />
+    return <div className="w-11 h-11 sm:w-8 sm:h-8" />
   }
 
   const isDark = theme === 'dark' || (theme === 'system' && typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches)
@@ -96,7 +96,7 @@ export function ThemeToggle() {
   return (
     <button
       onClick={toggle}
-      className="w-8 h-8 flex items-center justify-center rounded-md transition-colors hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-600 dark:text-stone-400"
+      className="w-11 h-11 sm:w-8 sm:h-8 flex items-center justify-center rounded-md transition-colors hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-600 dark:text-stone-400"
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
     >
       {isDark ? <SunIcon /> : <MoonIcon />}

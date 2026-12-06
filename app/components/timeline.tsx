@@ -189,7 +189,7 @@ export function Timeline({ children }: { children: ReactNode }) {
   const sid = `staff${id.replace(/:/g, '')}`
 
   return (
-    <div className="relative ml-3">
+    <div className="relative ml-1 sm:ml-3">
       {/* Curvy vertical music staff lines */}
       <svg
         className="absolute left-[-10px] top-0 h-full w-[22px] text-stone-200 dark:text-stone-800 pointer-events-none"
@@ -219,7 +219,7 @@ export function Timeline({ children }: { children: ReactNode }) {
         </g>
       </svg>
 
-      <div className="ml-7 space-y-8">{children}</div>
+      <div className="ml-5 sm:ml-7 space-y-8">{children}</div>
     </div>
   )
 }

@@ -36,6 +36,7 @@ export const metadata: Metadata = {
     siteName: 'Gia Bao Bui',
     locale: 'en_US',
     type: 'website',
+    images: [{ url: '/og?title=Gia%20Bao%20Bui', width: 1200, height: 630 }],
   },
   robots: {
     index: true,
